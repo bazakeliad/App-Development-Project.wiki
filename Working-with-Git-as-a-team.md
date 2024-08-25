@@ -18,6 +18,11 @@ $ git checkout -b <git-issue-number>-<name>
 ```
 (Please note the our branch naming convention is as follows: `<issue-number>-<name>`)
 
+Make sure to verify you are working on the most recent version of our repo by pulling the remote repo again:
+```
+$ git pull origin main  <-- when you are on your new work branch
+```
+
 ## 3. Add necessary feature according to your issue
 
 In this stage, your coding journey starts. Add your feature in your local repo and complete your task's DOD. Make sure you are following our development standards, our coding conventions and general best practices.
@@ -111,6 +116,6 @@ All review findings will be written down in the PR. At the end, the reviewer wil
 	3. Push Review changes 
 	4. Response to your review notes
 
-## 8. Merge PR and delete source work branch
+## 8. Merge PR, delete source work branch and squash commits if needed.
 At this point your PR should be approved and review notes are answered/fixed. Now, we can merge the PR.
 In most cases, to keep our repo clean and organized, we will want to delete our source work branch. We can do that by selecting the `remove source branch at merge` checkbox when merging the PR or Going to the All Branches tab and deleting the branch manually.
